@@ -38,7 +38,12 @@ Trained on a subset of KITTI raw and evaluated on held-out drives (see `results/
 Numbers are **not directly comparable** to the official Eigen benchmark, which uses the full
 training set and a fixed 697-frame test list.
 
-<!-- Paste the table from results/metrics.md here after running scripts/evaluate.py -->
+| abs rel | sq rel | RMSE | RMSE log | δ<1.25 | δ<1.25² | δ<1.25³ |
+|---------|--------|-------|----------|--------|---------|---------|
+| 0.167   | 1.478  | 6.666 | 0.245    | 0.767  | 0.933   | 0.974   |
+
+ResNet18 encoder, 20 epochs, batch size 12, LR step at 15, single T4 GPU.
+
 
 ## Run it
 
