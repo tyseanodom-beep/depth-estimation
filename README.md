@@ -5,7 +5,9 @@ Predicts a dense depth map from a **single camera image**, trained on driving vi
 neighbouring frames' viewpoints; if the predicted depth and camera motion are right, the warped
 neighbour matches the real frame.
 
-<!-- After evaluation, add a sample: ![example](results/samples/0000.png) -->
+![Input frame (top) and predicted depth (bottom, brighter = closer) on a held-out KITTI drive](results/samples/0000.png)
+
+*Top: input frame from a held-out KITTI drive. Bottom: predicted disparity (brighter = closer).*
 
 ## How it works
 
@@ -34,8 +36,8 @@ approach written for this project; no code is copied from the original repositor
 
 ## Results
 
-Trained on a subset of KITTI raw and evaluated on held-out drives. `scripts/evaluate.py` writes the full
-table to `results/metrics.md` and sample predictions to `results/samples/`.
+Trained on a subset of KITTI raw and evaluated on 224 frames from held-out drives ([`results/metrics.md`](results/metrics.md),
+[`results/metrics.json`](results/metrics.json)); `scripts/evaluate.py` regenerates them.
 Numbers are **not directly comparable** to the official Eigen benchmark, which uses the full
 training set and a fixed 697-frame test list.
 

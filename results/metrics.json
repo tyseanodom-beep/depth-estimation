@@ -1,0 +1,15 @@
+{
+  "frames": 224,
+  "checkpoint": "/content/drive/MyDrive/depth_runs/run1/best.pt",
+  "metrics": {
+    "abs_rel": 0.1672456283122301,
+    "sq_rel": 1.4776406717885817,
+    "rmse": 6.666473263076374,
+    "rmse_log": 0.24496191580380713,
+    "a1": 0.7672092700935413,
+    "a2": 0.9328415585276562,
+    "a3": 0.9736669367218548
+  },
+  "scale_ratio_median": 44.13699531555176,
+  "scale_ratio_std": 0.08145685939122425
+}
