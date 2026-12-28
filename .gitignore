@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Data, checkpoints and experiment logs (large; recreate with the scripts)
+data/
+runs/
+wandb/
+*.pt
+*.pth
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/

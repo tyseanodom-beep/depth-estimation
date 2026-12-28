@@ -28,7 +28,7 @@ def garg_crop(h: int, w: int) -> np.ndarray:
 
 
 def resize_to(arr: np.ndarray, h: int, w: int) -> np.ndarray:
-    return np.asarray(Image.fromarray(arr.astype(np.float32), mode="F").resize((w, h), Image.BILINEAR))
+    return np.asarray(Image.fromarray(arr.astype(np.float32)).resize((w, h), Image.BILINEAR))
 
 
 def evaluate_frame(gt_depth: np.ndarray, pred_disp: np.ndarray, median_scaling: bool = True,

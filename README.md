@@ -34,7 +34,8 @@ approach written for this project; no code is copied from the original repositor
 
 ## Results
 
-Trained on a subset of KITTI raw and evaluated on held-out drives (see `results/metrics.md`).
+Trained on a subset of KITTI raw and evaluated on held-out drives. `scripts/evaluate.py` writes the full
+table to `results/metrics.md` and sample predictions to `results/samples/`.
 Numbers are **not directly comparable** to the official Eigen benchmark, which uses the full
 training set and a fixed 697-frame test list.
 
@@ -53,7 +54,7 @@ Locally (CUDA, Apple Silicon `mps`, or CPU):
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                                            # geometry, metrics, data, one training step
+python -m pytest -q                                            # 16 tests: geometry, metrics, data, one training step
 python scripts/download_kitti.py --preset small --out data/kitti   # ~8 training + 4 test drives
 python scripts/make_splits.py --data data/kitti --preset small
 python scripts/train.py --data data/kitti --out runs/run1 --epochs 20 --wandb

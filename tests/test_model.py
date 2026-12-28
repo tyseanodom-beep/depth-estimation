@@ -78,7 +78,7 @@ def test_dataset_items_and_one_training_step(tmp_path):
     for _ in range(3):
         loss, outputs, parts = tr.compute_losses(batch)
         tr.opt.zero_grad(); loss.backward(); tr.opt.step()
-        losses.append(float(loss))
+        losses.append(loss.item())
     assert all(np.isfinite(losses))
     assert outputs["automask"].shape == (2, 1, 64, 192)
     tr.save(tmp_path / "ck.pt")
